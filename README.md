@@ -1,3 +1,4 @@
 # SC_302_Documentacion_JN_Maykol_Viquez
 Documentacion del Sofftware
-Esta es mi primera práctica con GitHub
+Linea de github ejemplo 
+Estoy trabajando en una nueva rama
